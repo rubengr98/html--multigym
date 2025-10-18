@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ximnasio Multigym – Mugardos</title>
+  <meta name="description" content="Ximnasio Multigym en Mugardos: Kick Boxing, Pilates, Musculación y asesoramiento. Para todos los niveles, para todas las metas." />
+  <meta property="og:title" content="Ximnasio Multigym – Mugardos" />
+  <meta property="og:description" content="Kick Boxing, Pilates y Musculación en Mugardos. ¡Empieza hoy!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tudominio.com" />
+  <meta property="og:image" content="/og-image.jpg" />
+  <link rel="icon" href="/favicon.ico" />
+  <style>
+    :root{
+      --rojo-lava:#E01919; /* rojo marca */
+      --gris-grafito:#2B2B2B;
+      --gris-claro:#F2F2F2;
+      --negro:#0F0F0F;
+      --blanco:#fff;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial,sans-serif;color:#111;background:var(--blanco)}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1100px, 92%);margin-inline:auto}
+    header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid #eee}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.5px}
+    .brand-logo{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,var(--rojo-lava),#8a0f0f)}
+    .nav a{margin-left:18px;font-weight:600;opacity:.85}
+    .btn{display:inline-block;padding:12px 18px;border-radius:999px;font-weight:700}
+    .btn-primary{background:var(--rojo-lava);color:#fff;box-shadow:0 6px 20px rgba(224,25,25,.35)}
+    .btn-outline{border:2px solid var(--rojo-lava);color:var(--rojo-lava)}
+
+    /* Hero */
+    .hero{background:linear-gradient(180deg,var(--gris-claro),#fff);padding:64px 0}
+    .hero-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center}
+    .hero h1{font-size: clamp(28px, 4vw, 48px);line-height:1.05;margin:0}
+    .hero p{font-size:clamp(16px, 2vw, 20px);opacity:.85}
+    .hero-card{background:#fff;border:1px solid #eee;border-radius:18px;padding:18px}
+    .pill{display:inline-flex;align-items:center;gap:8px;border:1px solid #eee;padding:8px 12px;border-radius:999px;background:#fff;margin-bottom:12px}
+
+    /* Secciones */
+    section{padding:64px 0}
+    .section-title{font-size:clamp(22px,3vw,32px);margin:0 0 8px}
+    .section-sub{margin:0 0 28px;color:#666}
+
+    /* Tarjetas */
+    .grid{display:grid;gap:18px}
+    .grid-3{grid-template-columns:repeat(3,1fr)}
+    .card{border:1px solid #eee;border-radius:16px;padding:18px;background:#fff}
+    .card h3{margin:0 0 6px}
+    .price{font-size:22px;font-weight:800;color:var(--rojo-lava)}
+
+    /* Tabla simple */
+    table{width:100%;border-collapse:collapse}
+    th,td{padding:12px;border-bottom:1px solid #eee;text-align:left}
+    th{background:#fafafa}
+
+    /* Testimonios */
+    .testi{display:flex;gap:18px;overflow:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+    .testi .card{min-width:280px;scroll-snap-align:start}
+
+    /* CTA */
+    .cta{background:linear-gradient(135deg,#fff,var(--gris-claro));border:1px solid #eee;border-radius:18px;padding:28px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+
+    /* Footer */
+    footer{background:var(--negro);color:#ddd;padding:32px 0}
+    footer a{color:#fff;opacity:.9}
+
+    /* Responsive */
+    @media (max-width:840px){
+      .hero-grid{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:1fr}
+      .cta{flex-direction:column;align-items:flex-start}
+      .nav a{margin-left:12px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true"></div>
+        <span>Ximnasio Multigym</span>
+      </div>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#precios">Precios</a>
+        <a href="#horarios">Horarios</a>
+        <a href="#contacto" class="btn btn-primary">Empieza hoy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill">💪 Para todos los niveles · Para todas las metas</div>
+          <h1>Tu gimnasio en Mugardos para cambiar tu cuerpo y tu energía</h1>
+          <p>Kick Boxing · Pilates · Musculación · Asesoramiento personalizado. Entrena con un plan claro y un ambiente cercano.</p>
+          <div style="display:flex;gap:12px;margin-top:14px">
+            <a href="#contacto" class="btn btn-primary">Quiero probar</a>
+            <a href="#precios" class="btn btn-outline">Ver precios</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3 style="margin:0 0 8px">Oferta de bienvenida 🔥</h3>
+          <p style="margin:0 0 12px">Reserva tu plaza este mes y consigue <strong>matrícula gratis</strong> + guía de inicio.</p>
+          <ul style="margin:0;padding-left:18px;line-height:1.7">
+            <li>Plan de entrenamiento inicial</li>
+            <li>Asesoramiento básico de nutrición</li>
+            <li>Acceso a sala de musculación</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios">
+      <div class="container">
+        <h2 class="section-title">Servicios</h2>
+        <p class="section-sub">Entrenamientos efectivos, técnica cuidada y seguimiento real.</p>
+        <div class="grid grid-3">
+          <article class="card">
+            <h3>Kick Boxing</h3>
+            <p>Mejora tu condición física, coordinación y confianza con clases técnicas y dinámicas.</p>
+          </article>
+          <article class="card">
+            <h3>Pilates</h3>
+            <p>Fortalece tu core, corrige postura y alivia dolores con sesiones para todos los niveles.</p>
+          </article>
+          <article class="card">
+            <h3>Musculación</h3>
+            <p>Planificación de rutinas por objetivos, desde iniciación a rendimiento y estética.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRECIOS -->
+    <section id="precios" style="background:var(--gris-claro)">
+      <div class="container">
+        <h2 class="section-title">Precios</h2>
+        <p class="section-sub">Transparencia total. Sin permanencias.</p>
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>Kick Boxing</h3>
+            <div class="price">30€ / mes</div>
+            <p style="margin:6px 0 0">Clases dirigidas semanales.</p>
+          </div>
+          <div class="card">
+            <h3>Pilates</h3>
+            <div class="price">50€ / mes</div>
+            <p style="margin:6px 0 0">Grupos reducidos. Enfoque en técnica y salud.</p>
+          </div>
+          <div class="card">
+            <h3>Musculación</h3>
+            <div class="price">35€ / mes</div>
+            <p style="margin:6px 0 0">Acceso sala + plan de entrenamiento base.</p>
+          </div>
+        </div>
+        <div class="card" style="margin-top:18px">
+          <h3>Combos</h3>
+          <table>
+            <tr><th>Plan</th><th>Precio</th><th>Incluye</th></tr>
+            <tr><td>Musculación + Rutina</td><td>50€</td><td>Plan personalizado actualizado</td></tr>
+            <tr><td>Musculación + Asesoramiento</td><td>60€</td><td>Seguimiento y ajustes mensuales</td></tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- HORARIOS (ejemplo editable) -->
+    <section id="horarios">
+      <div class="container">
+        <h2 class="section-title">Horarios (ejemplo)</h2>
+        <p class="section-sub">Actualiza aquí tus horas reales.</p>
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>Kick Boxing</h3>
+            <p>Lu/Mi 19:00 – 20:00</p>
+          </div>
+          <div class="card">
+            <h3>Pilates</h3>
+            <p>Ma/Ju 18:00 – 19:00</p>
+          </div>
+          <div class="card">
+            <h3>Musculación</h3>
+            <p>Lunes a Viernes 9:00 – 22:00</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section>
+      <div class="container">
+        <h2 class="section-title">Lo que dicen nuestros socios</h2>
+        <div class="testi">
+          <div class="card"><strong>Maika</strong><p>“Ambiente cercano y entrenos que de verdad se notan. ¡Muy recomendado!”</p></div>
+          <div class="card"><strong>Pablo</strong><p>“Me puse en forma sin lesiones y con objetivos claros. Top.”</p></div>
+          <div class="card"><strong>Bea</strong><p>“Las clases de Pilates me cambiaron la espalda. Profes muy atentos.”</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA CONTACTO -->
+    <section id="contacto">
+      <div class="container cta">
+        <div>
+          <h3 style="margin:0 0 8px">¿Listo para empezar?</h3>
+          <p style="margin:0">Escríbenos por WhatsApp o email y te reservamos plaza.</p>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-primary" href="https://wa.me/34600000000" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn-outline" href="mailto:rubengr98@gmail.com?subject=Info%20Ximnasio%20Multigym">Email</a>
+          <a class="btn btn-outline" href="#mapa">Cómo llegar</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAPA (pon tu dirección exacta) -->
+    <section id="mapa" style="padding-top:0">
+      <div class="container" style="overflow:hidden;border-radius:16px;border:1px solid #eee">
+        <iframe title="Mapa Ximnasio Multigym" src="https://www.google.com/maps?q=Mugardos&output=embed" width="100%" height="340" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap">
+      <div>
+        <strong>Ximnasio Multigym</strong>
+        <p style="margin:.3rem 0 0;opacity:.8">Mugardos · A Coruña</p>
+        <p style="margin:.3rem 0 0;opacity:.8">© <span id="y"></span> Multigym. Todos los derechos reservados.</p>
+      </div>
+      <div>
+        <a href="#" style="margin-right:14px">Instagram</a>
+        <a href="#" style="margin-right:14px">TikTok</a>
+        <a href="#">Aviso legal</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
